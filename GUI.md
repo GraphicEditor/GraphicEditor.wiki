@@ -1,10 +1,10 @@
 # GUI
 
 ## Светлая тема окна редактора:
-![image](https://github.com/GraphicEditor/GraphicEditor/assets/159773898/f5c9c42a-b43f-48ef-a80a-dcd0b6c97eef)
+![image](https://github.com/GraphicEditor/GraphicEditor/assets/159773898/14e2e16d-d47d-4f14-b624-a780eb17ec4c)
 
 ## Тёмная тема окна редактора:
-![image](https://github.com/GraphicEditor/GraphicEditor/assets/159773898/802269c1-d0b6-4f02-99d2-9254953c482e)
+![image](https://github.com/GraphicEditor/GraphicEditor/assets/159773898/ef611942-9e1a-4e35-926b-692a33e66f78)
 
 
 ## Ссылка на макет GUI:
